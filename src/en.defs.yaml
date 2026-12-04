@@ -4,6 +4,9 @@ fix:
 leave:
   name: leave
   description: Leave the current voice channel.
+fix-voice:
+  name: fix-voice
+  description: Reconnect to voice, on another voice region when I can change it.
 join:
   name: join
   description: Joins the voice channel you're currently in.

@@ -173,6 +173,14 @@ events:
         with {{command}}.
     notification:
       join_failed: I failed to join your voice channel.
+      join_timed_out: >-
+        I can't join your voice channel while I'm timed out in this server.
+      join_missing_permissions: >-
+        I can't join your voice channel. I need permission to view it, connect
+        and speak there.
+      join_user_limit: >-
+        I couldn't join your voice channel. It has a user limit, and I need the
+        Move Members permission to join it when it's full.
       playback_failed: Failed to play {{track}}.
       scheduler_failed: >-
         The player scheduler for this server failed. Please run `/leave`, then
@@ -444,6 +452,16 @@ commands:
   leave:
     success_channel: Left {{channel}}.
     destroyed: Stopped the player for this server.
+  fix_voice:
+    not_connected: I'm not in a voice channel.
+    moved: >-
+      Reconnected to {{channel}} and moved its voice region to **{{region}}**.
+    reconnected: Reconnected to {{channel}}.
+    region_hint: >-
+      If it still sounds off, a server manager can change the channel's voice
+      region in its settings under **Region Override**, or give me **Manage
+      Channels** and run this again so I can.
+    region_guide: Changing a voice channel's region in Discord.
   join:
     conflict: I'm already in a voice channel.
     failure: I failed to join that voice channel.
@@ -458,6 +476,9 @@ commands:
         the button below.
       reinvite: Re-invite with permissions
     success: Joined {{channel}}.
+    timed_out: >-
+      I'm timed out in this server, so I can't join voice channels. Ask a
+      server admin to remove the timeout.
   skip:
     success: "{{user}} skipped the song."
     vote:
