@@ -111,6 +111,22 @@ buttons:
   remove:
     none: I couldn't find the item you wanted to remove...
     done: "{{author}} removed {{track}} from the queue."
+  save_to_playlist:
+    placeholder: Pick playlists
+    saved: "{{user}} saved {{track}} to {{playlists}}."
+    already: Already in {{playlists}}.
+    some_failed: Some playlists couldn't take it.
+    none: >-
+      You don't have a playlist you can add to yet. Make one with `/playlist
+      create`.
+    gone: That song isn't around anymore.
+  more:
+    shuffle: Shuffle
+    autoplay_on: Turn on autoplay
+    autoplay_off: Turn off autoplay
+    save_to_playlist: Save to playlist
+    fix_voice: Fix voice
+    stop: Stop
   play_next:
     not_found: That song isn't in the queue anymore.
     done: "{{author}} moved {{track}} to play next."
