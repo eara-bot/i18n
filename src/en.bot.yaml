@@ -465,6 +465,9 @@ commands:
       If it still sounds off, a server manager can change the channel's voice
       region in its settings under **Region Override**, or give me **Manage
       Channels** and run this again so I can.
+    region_hint_manual: >-
+      If it still sounds off, a server manager can change the channel's voice
+      region in its settings under **Region Override**.
     region_guide: Changing a voice channel's region in Discord.
   join:
     conflict: I'm already in a voice channel.
