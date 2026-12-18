@@ -52,6 +52,7 @@ common:
   open_in_web_player: Open in web player
   remove: Remove
   play_now: Play Now
+  play_next: Play Next
   next: Next
   previous: Previous
   unknown_artist: Unknown Artist
@@ -110,6 +111,9 @@ buttons:
   remove:
     none: I couldn't find the item you wanted to remove...
     done: "{{author}} removed {{track}} from the queue."
+  play_next:
+    not_found: That song isn't in the queue anymore.
+    done: "{{author}} moved {{track}} to play next."
   correlated_remove:
     none: The songs that were queued are nowhere to be found...
     done_one: "{{author}} removed 1 song that was queued."
